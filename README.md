@@ -1,16 +1,27 @@
-## Hi there 👋
+# Vassiliev
 
-<!--
-**vassilievz/vassilievz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of Zentrix Network.
 
-Here are some ideas to get you started:
+Building open source tools and platforms focused on simplicity, performance and accessibility.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Current Project
+
+### Shappire Tools
+
+A complete open source toolkit that brings media downloads, converters, developer utilities and Discord tools into one platform.
+
+🌐 https://shappire.tools/
+
+📦 https://github.com/Zentrix-Network/shappiretools
+
+## 🛠️ Technologies
+
+- JavaScript / TypeScript
+- Node.js
+- React
+- Docker
+- Linux
+
+## 📌 About
+
+I enjoy building useful software, improving infrastructure and creating projects that solve real problems.
