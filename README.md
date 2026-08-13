@@ -1,124 +1,131 @@
 <div align="center">
 
-# 👋 Hello, I'm Vassiliev
+# Vassiiev
 
-### Founder of Zentrix Network • Full Stack Developer • Open Source Builder
+### Software Developer • Content Creator • Open Source Builder
 
-Building useful tools, scalable systems and open source projects focused on simplicity, performance and accessibility.
+Building tools, communities and projects that make technology more accessible.
 
-[![Shappire Tools](https://img.shields.io/badge/Shappire%20Tools-Open%20Source-6C5CE7?style=for-the-badge&logo=github)](https://shappire.tools/)
-[![GitHub](https://img.shields.io/badge/GitHub-vassilievz-181717?style=for-the-badge&logo=github)](https://github.com/vassilievz)
+[![Website](https://img.shields.io/badge/Shappire%20Tools-6C5CE7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shappire.tools/)
+[![Organization](https://img.shields.io/badge/Zentrix%20Network-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zentrix-Network)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## About Me
 
-I'm a developer passionate about building software that solves real problems.
+I'm Vassiiev, a 21-year-old developer, content creator and founder of **Zentrix Network**.
 
-My main focus is creating complete platforms, backend systems and open source tools that are practical, reliable and easy to use.
+For more than 5 years, I have been creating scripts, tools and projects for free with the goal of helping online communities and making technology easier to access.
 
-Currently, I am the founder of **Zentrix Network**, where I develop and maintain projects focused on technology, automation and user-friendly solutions.
+My journey started by building small utilities and sharing them with others. Over time, that passion evolved into creating complete platforms, open source projects and communities around technology.
 
-I believe great software is not only about code, but about creating experiences that make people's lives easier.
+Today, I focus on developing scalable applications, improving user experiences and building tools that solve real problems.
 
 ---
 
-# 💎 Featured Project
+## What I Build
 
-## Shappire Tools
+### Shappire Tools
 
-<img src="https://shappire.tools/favicon.ico" width="80">
+A complete open source toolkit designed to bring useful tools together in one place.
 
-An open source platform that brings multiple tools together in one place.
+Instead of needing multiple websites for different tasks, Shappire combines utilities such as:
 
-Instead of requiring users to visit several different websites for different tasks, Shappire aims to provide a complete toolkit with:
+• Media tools  
+• File converters  
+• Developer utilities  
+• Discord tools  
+• Productivity features  
 
-- Media downloads
-- File converters
-- Developer utilities
-- Discord tools
-- Document tools
-- More features constantly being developed
+The project is constantly evolving with new features, improvements and community feedback.
 
-🌐 Website:
+Website:
 https://shappire.tools/
 
-📦 Repository:
+Repository:
 https://github.com/Zentrix-Network/shappiretools
+
 
 ---
 
-# 🛠️ Technologies & Tools
+## Zentrix Network
 
-### Backend
+Zentrix Network is the organization behind my open source projects.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+The goal is simple: create useful software, share knowledge and build projects that can help people around the world.
+
+https://github.com/Zentrix-Network
+
+
+---
+
+## Beyond Code
+
+Programming is only part of what I do.
+
+I also create content on YouTube, build communities on Discord and share my projects with people who are interested in technology.
+
+Through videos, tutorials and open source releases, my goal has always been to teach, experiment and help others create better things.
+
+---
+
+## Technologies
+
+### Backend & Infrastructure
+
+Node.js  
+JavaScript / TypeScript  
+Python  
+Docker  
+Linux  
+REST APIs  
+
 
 ### Frontend
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+React  
+Next.js  
+Vite  
+Modern CSS  
 
-### Infrastructure
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+### Tools
 
----
+Git  
+GitHub Actions  
+Cloud Infrastructure  
+Automation
 
-# 📊 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vassilievz&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vassilievz&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
 
 ---
 
-# 🌱 Currently Working On
+## Currently Working On
 
-- Expanding Shappire Tools into a complete utility platform
-- Improving backend architecture and scalability
-- Building open source projects through Zentrix Network
-- Learning new technologies and improving software engineering practices
+• Expanding Shappire Tools into a complete platform  
+• Improving backend architecture and scalability  
+• Creating new open source tools  
+• Growing the Zentrix Network community  
+• Sharing knowledge through content creation  
 
----
-
-# 🤝 Open Source
-
-I believe great projects are built together.
-
-The Shappire ecosystem is open source and welcomes contributions, suggestions and feedback from developers and users.
-
-If you enjoy the project, consider giving it a ⭐ on GitHub or helping improve it.
 
 ---
 
-# 📫 Contact
+## Open Source
 
-🌐 Shappire:
-https://shappire.tools/
+I believe software becomes better when people can learn from it, improve it and build together.
 
-🏢 Zentrix Network:
-https://github.com/Zentrix-Network
+Most of my projects are created with the idea of being useful, accessible and available for everyone.
 
-💻 GitHub:
-https://github.com/vassilievz
+If any of my projects helped you, consider supporting them by sharing, contributing or leaving a star.
 
 ---
 
 <div align="center">
 
-⭐ Building, learning and improving every day.
+Building.
+Learning.
+Sharing.
 
 </div>
